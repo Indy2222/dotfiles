@@ -164,8 +164,12 @@ SSH
 
 ```bash
 sudo pacman -S openssh
-ssh-keygen -t rsa -b 4096 -C "martin.indra@mgn.cz"
-ssh-add ~/.ssh/id_rsa
+ssh-keygen -t ed25519 -a 100 -C "martin.indra@mgn.cz" \
+    -f ~/.ssh/id_ed25519
+systemctl --user enable --now ssh-agent.socket
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+ssh-add -t 8h ~/.ssh/id_ed25519
+ln -s ~/dotfiles/ssh/config ~/.ssh/config
 ```
 
 Add the SSH key to GitHub and GitLab.

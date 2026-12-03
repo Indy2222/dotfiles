@@ -1,0 +1,8 @@
+IdentityFile ~/.ssh/id_ed25519
+IdentitiesOnly yes
+AddKeysToAgent 8h
+KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512
+Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com
+HostKeyAlgorithms ssh-mldsa44-ed25519-cert,ssh-ed25519-cert-v01@openssh.com,ssh-mldsa44-ed25519,ssh-ed25519
+PubkeyAcceptedAlgorithms ssh-mldsa44-ed25519-cert,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,ssh-mldsa44-ed25519,ssh-ed25519,sk-ssh-ed25519@openssh.com
+CASignatureAlgorithms ssh-mldsa44-ed25519,ssh-ed25519,sk-ssh-ed25519@openssh.com
